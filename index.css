@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #020617, #010409);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #f8fafc;
+}
+
+.header{
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo{
+    width: 65px;
+    filter: drop-shadow(0 0 5px #3b82f6);
+}
+
+.header-links a{
+    color: #94a3b8;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.header-links a:hover{
+    background-color: #0f172a;
+    color: #60a5fa;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.card-page{
+    width: 420px;
+    border-radius: 18px;
+    padding: 2px;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+.card__content{
+    background: #020617;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+label{
+    color: #60a5fa; 
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+input,
+textarea{
+    background: #000000;
+    border: 1px solid #1e293b;
+    padding: 12px;
+    border-radius: 1
